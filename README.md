@@ -29,7 +29,7 @@
 
 ## 📹 Phase 1 Video
 
-> 🎬 **Strategy Video (2 min):** [Link to be added before March 20 EOD]
+> 🎬 **Strategy Video (2 min):** https://youtu.be/v4WrtWm-paQ
 
 ---
 
